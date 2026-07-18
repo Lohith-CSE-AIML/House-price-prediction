@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏠 House Price Prediction using Machine Learning
 
 ## Overview
@@ -53,3 +54,7 @@ pip install -r requirements.txt
 
 streamlit run app/app.py
 ```
+=======
+# House-price-prediction
+A Machine Learning web application that predicts house prices using Random Forest Regression and Streamlit.
+>>>>>>> f852cab4f00c02d8f5a19cd690ea55aea7d5d8a1
