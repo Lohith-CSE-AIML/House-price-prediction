@@ -136,15 +136,9 @@ The application uses the following features for prediction:
 
 ## 📸 Application Preview
 
-> **Add a screenshot of your Streamlit application here.**
+> <img width="1551" height="832" alt="House Price Prediction App" src="https://github.com/user-attachments/assets/1bd50989-6b81-4712-9aef-758993bb02bd" />
 
-Example:
 
-```
-images/app_screenshot.png
-```
-
----
 
 ## 👨‍💻 Developer
 
